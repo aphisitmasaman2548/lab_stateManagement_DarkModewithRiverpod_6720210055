@@ -1,5 +1,7 @@
 # app
 
+[เปิดเอกสารอธิบายโปรเจกต์ (PDF)](./คู่มืออธิบายโปรเจกต์.pdf)
+
 A new Flutter project.
 
 ## Getting Started
