@@ -18,7 +18,7 @@ class MyApp extends ConsumerWidget {
       theme: ThemeData.light(),
       darkTheme: ThemeData.dark(),
       home: const HomeScreen(),
-    );
+    ); 
   }
 }
 
@@ -42,7 +42,7 @@ class HomeScreen extends ConsumerWidget {
             ),
             const SizedBox(height: 20),
             Text(
-              'ขณะนี้คุณกําลังใชโหมด: ${themeMode == ThemeMode.light ? "กลางวัน" : "กลางคืน"}',
+              'ขณะนี้คุณกําลังใช้โหมด: ${themeMode == ThemeMode.light ? "กลางวัน" : "กลางคืน"}',
               style: const TextStyle(fontSize: 18),
             ),
             const SizedBox(height: 30),
@@ -51,7 +51,7 @@ class HomeScreen extends ConsumerWidget {
                 // เรียกใช Method toggleTheme() ผาน notifier
                 ref.read(themeProvider.notifier).toggleTheme();
               },
-              child: const Text('สลับโหมดหนาจอ'),
+              child: const Text('สลับโหมดหน้าจอ'),
             ),
           ],
         ),
